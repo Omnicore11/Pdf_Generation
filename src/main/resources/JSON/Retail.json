@@ -1,0 +1,28 @@
+{
+  "Product": {
+    "AccountName": "John Doe",
+    "ProductNum": "ACC123456789",
+    "ProductCode": "Current",
+    "Customer": {
+      "CIF": "CIF00123",
+      "Address1": "123 Main Street",
+      "Address2": "Doha, Qatar",
+      "Address3": ""
+    },
+    "ProductCCY": "INR",
+    "CashLimit": "5,000,000",
+    "UtilizedLimit": "720,000",
+    "IBAN": "QA58DOHB00001234567890",
+    "Transactions": {
+      "Summary": {
+        "StatementDa": "31-Oct-2025",
+        "StatementPe": "01-Oct-2025 to 31-Oct-2025"
+      }
+    }
+  },
+  "footer": {
+    "generatedOn": "2025-11-03T10:00:00Z",
+    "disclaimer": "This statement is system-generated and does not require a signature.",
+    "contactInfo": "For assistance, call 800-1234 or visit www.dukhanbank.com"
+  }
+}
